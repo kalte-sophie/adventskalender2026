@@ -97,6 +97,24 @@ if st.session_state.tag is not None:
         st.markdown("Lochkorrosion, K01, ist der erste Eintrag im Katalog der Alterungsmechanismen (KATAM)")
         st.markdown("Der KATAM ist ein wichtiges Referenzdokument in der Alterungsüberwachung.")
 
+
+    elif tag == 2:
+
+        st.markdown("Es war einmal ein Eisen.")
+        st.markdown("Es war stark, zuverlässig und eigentlich ganz zufrieden mit sich.")
+        st.markdown("Doch eines Tages begegnete es dem Kohlenstoff.")
+        st.markdown("„Komm“, sagte der Kohlenstoff, „zusammen können wir viel mehr.“")
+        st.markdown("Und so eintstand eine tolle Freundschaft.")
+        st.markdown("Der Stahl war geboren. ✨")
+        st.markdown("Im Laufe der Jahre kamen weitere Freunde dazu.")
+        st.markdown("Chrom brachte Korrosionsbeständigkeit,")
+        st.markdown("Nickel half unter anderem bei Zähigkeit und Gefügestabilität,")
+        st.markdown("und Molybdän machte sich dort nützlich, wo es etwas anspruchsvoller wurde.")
+        st.markdown("Manche Stähle wurden weich und gut formbar, andere hart und hochfest.")
+        st.markdown("Manche hielten Hitze aus, andere Kälte, Druck oder eine ziemlich ungemütliche chemische Umgebung.")
+        st.markdown("Doch ganz gleich, wie gut die Legierung war:")
+        st.markdown("Auch Stahl wird älter.")
+
     else:
 
         st.info(
