@@ -115,6 +115,126 @@ if st.session_state.tag is not None:
         st.markdown("Doch ganz gleich, wie gut die Legierung war:")
         st.markdown("Auch Stahl wird älter.")
 
+
+
+
+    elif tag == 3:
+
+        st.markdown("### 🕯️ Advent, Advent, ein Lichtlein brennt ...")
+
+        st.markdown("### 🎄 Eine kleine Reise durchs elektromagnetische Weihnachtsspektrum")
+
+        st.markdown(
+            """
+            **lange Wellenlänge**  ⟵━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⟶  **kurze Wellenlänge**  
+            **niedrige Frequenz**  ⟵━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⟶  **hohe Frequenz**
+            """
+        )
+
+        spalten = st.columns(6)
+
+        with spalten[0]:
+
+            st.markdown("### 📻")
+
+            st.markdown("**Radiowellen**")
+
+            st.write("🎶 Jingle Bells und Last Christmas im Radio")
+
+            st.markdown("**Weihnachtsfaktor**")
+
+            st.write("🎄🎄🎄🎄🎄")
+
+        with spalten[1]:
+
+            st.markdown("### ♨️")
+
+            st.markdown("**Infrarot**")
+
+            st.write("🔥 Wohlige Wärme von Kerzen und aus dem Kamin")
+
+            st.markdown("**Weihnachtsfaktor**")
+
+            st.write("🎄🎄🎄🎄🎄")
+
+        with spalten[2]:
+
+            st.markdown("### 🌈")
+
+            st.markdown("**Sichtbares Licht**")
+
+            st.write("✨ Weihnachtsbeleuchtung in der Stadt")
+
+            st.markdown("**Weihnachtsfaktor**")
+
+            st.write("🎄🎄🎄🎄🎄")
+
+        with spalten[3]:
+
+            st.markdown("### ☀️")
+
+            st.markdown("**UV-Strahlung**")
+
+            st.write("😎 Im Dezember in Wallisellen eher Mangelware")
+
+            st.markdown("**Weihnachtsfaktor**")
+
+            st.write("🎄")
+
+        with spalten[4]:
+
+            st.markdown("### 🩻")
+
+            st.markdown("**Röntgenstrahlung**")
+
+            st.write("🎁 Was steckt wohl im Geschenk?")
+
+            st.markdown("**Weihnachtsfaktor**")
+
+            st.write("🎄")
+
+            st.markdown("**Strahlenschutzfaktor**")
+
+            st.write("☢️☢️☢️")
+
+        with spalten[5]:
+
+            st.markdown("### ☢️")
+
+            st.markdown("**Gammastrahlung**")
+
+            st.write("⭐ Der Stern von Bethlehem, wer weiss?")
+
+            st.markdown("**Weihnachtsfaktor**")
+
+            st.write("🤷")
+
+            st.markdown("**Strahlenschutzfaktor**")
+
+            st.write("☢️☢️☢️☢️☢️")
+
+        st.divider()
+
+        st.markdown(
+
+            """
+
+            **Fun Fact**
+
+
+            Vom Weihnachtslied bis zur Gammastrahlung.
+            
+            Die strahlende Kerze am Adventskranz und die Dosis im Kraftwerk. 
+            
+            Sie sind alle sehr sehr weit entfernte Verwandte. 
+            
+            Alles gehört zur gleichen Familie der **elektromagnetischen Strahlung**.
+
+            """
+
+        )
+
+
     else:
 
         st.info(
