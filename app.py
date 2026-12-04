@@ -234,7 +234,7 @@ if st.session_state.tag is not None:
 
         )
 
-    if tag == 4:
+    elif tag == 4:
         st.header("⚒️ Glück auf!")
         st.caption("""
         "Glück auf!" ist ein deutschsprachiger Bergmannsgruss und beschreibt die Hoffnung der Bergleute es mögen sich doch neue Erzgänge auftun.
