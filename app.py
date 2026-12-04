@@ -394,6 +394,56 @@ if st.session_state.tag is not None:
             )
 
 
+    elif tag == 7:
+        st.header("📜 Wenn Metallurgen dichten. Eine Ode an die Korrosion.")
+
+        st.write("""
+        ### Rust’s a Must
+        """)
+        st.caption("by R.B. Ross")
+
+        st.write("""
+
+        Mighty ships upon the ocean
+        
+        Suffer from severe corrosion;
+        
+        Even those that stay at dock side
+        
+        Are rapidly becoming oxide.
+        
+        Alas, that piling in the sea
+        
+        is mostly Fe2O3
+        
+        ‘Cause when the wind is salt and gusty
+        
+        Things are getting awful rusty.
+        
+       
+       
+        We can measure it, we can test it;
+        
+        We can halt it or arrest it;
+        
+        We can gather it and weigh it;
+        
+        We can coat it, we can spray it;
+        
+        We can examine and dissect it;
+        
+        We can cathodically protect it.
+        
+        We can pick it up and drop it
+        
+        But heaven knows, we’ll never stop it.
+        
+        So here’s to rust: no doubt about it,
+        
+        Most of us would stave without it.  
+        """)
+
+        st.info("Danke an Mike für den Hinweis zu diesem Gedicht. 🙏")
     else:
 
         st.info(
