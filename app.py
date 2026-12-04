@@ -234,6 +234,165 @@ if st.session_state.tag is not None:
 
         )
 
+    if tag == 4:
+        st.header("⚒️ Glück auf!")
+        st.caption("""
+        "Glück auf!" ist ein deutschsprachiger Bergmannsgruss und beschreibt die Hoffnung der Bergleute es mögen sich doch neue Erzgänge auftun.
+        """)
+
+        st.write(
+            """
+            Heute ist **Barbara-Tag**! 
+
+            Die heilige Barbara gilt unter anderem als **Schutzpatronin der Bergleute**.
+            
+            
+            Der Barbara Tag heute ist also ein guter Anlass einmal ganz an den Anfang unserer
+            Werkstoffgeschichte zurückzugehen.
+
+            Denn bevor aus Stahl eine Rohrleitung, eine Schraube oder ein Behälter wird,
+            beginnt seine Geschichte viel tiefer unten:
+
+            im Berg 🏔️, oder wie es im Bergbau auch heisst *unter Tage*. ⛏️
+            """
+        )
+
+        st.subheader("🌍 Wo gibt es denn überall Eisenerz?")
+
+        st.write(
+            """
+            **Eisenerz** ist ein natürlich vorkommender mineralischer Rohstoff,
+            aus dem Eisen gewonnen werden kann.
+
+            Das Eisen liegt darin nicht als reines Metall vor, sondern überwiegend
+            chemisch gebunden. Die häufigste Form ist **Eisenoxid**.
+
+            Eisenerz wird heute in vielen Regionen der Erde abgebaut.
+            
+            Die mit Abstand größten Förderländer sind akutell **Australien**,
+            **Brasilien** (im Amazonasurwald, in der Serra dos Carajás, ist die grösste Eisenerzlagerstätte der Welt), China und Indien.
+
+            Weitere große Produzenten sind unter anderem **Russland,
+            Kanada und Südafrika**.
+            """
+        )
+
+        st.image(
+            "bild04.png",
+            caption="Eisenerzförderung weltweit – Quelle: Wikimedia Commons / Autor: Jklamo ",
+            use_container_width=True
+        )
+
+
+        st.info(
+            """
+            💭 **Ein kleiner Gedanke am Rande**
+
+            Rohstoffe sind nicht nur eine Frage der Geologie.
+
+            Wo Rohstoffe vorkommen, wem die Minen gehören, wer sie abbaut,
+            wo verarbeitet wird und wer am Ende an der Wertschöpfung verdient,
+            sind auch **wirtschaftliche, politische und gesellschaftliche Fragen**.
+            Rohstoffvorkommen sind im wahrsten Sinne des Wortes Schätze für eine Region.  
+            Wer allerdings die Macht darüber hat ist oft auch Grund für Konflikte und sogar Kriege. 
+            """
+        )
+
+    elif tag == 5:
+        st.header("🍷🔥 Glühwein")
+
+        st.write("""
+        Weil Wochenende ist, gibt es heute keine Wissenschaft, keine Werkstoffe und keine Weiterbildung.
+
+        Stattdessen heisse Getränke und ein bisschen Musik. 🎶
+
+        Ein bisschen melancholisch.
+        Ein bisschen schräg.
+        Und irgendwie ziemlich cool. 
+        
+        🎶 Bühne frei für *Die Nowak* mit ihrem Song **Glühwein**:
+        """)
+
+        st.video("https://www.youtube.com/watch?v=Zs5cgfYYeJ0&list=RDZs5cgfYYeJ0&start_radio=1")
+
+
+    elif tag == 6:
+        st.header("🎅 Der Samichlaus ist unterwegs")
+
+        st.write("""
+        Bevor es 🍊🥜🍫 gibt,
+        muss natürlich noch die entscheidende Frage geklärt werden:
+
+        **Wie vorbildlich warst du dieses Jahr im Büro?** 😇
+
+        Sei ehrlich und setzte den Slider von 0 = ähm … 😬 bis 10 = vorbildlich 😇. 
+        
+        Der Samichlaus weiß sowieso Bescheid. 👀
+        """)
+
+        st.subheader("📜 Das Büro-Sündenregister")
+
+        stunden = st.slider(
+            "⏱️ Stundenerfassung immer rechtzeitig gemacht?",
+            0, 10, 5
+        )
+
+        schreibtisch = st.slider(
+            "✨ Schreibtisch am Ende des Arbeitstages sauber hinterlassen?",
+            0, 10, 5
+        )
+
+
+        antworten = st.slider(
+            "📩 „Allen antworten“ nur verwendet, wenn wirklich alle die Antwort brauchten?",
+            0, 10, 5
+        )
+
+
+
+        # Durchschnitt aus allen Antworten berechnen
+        punkte = (
+                         stunden
+                         + schreibtisch
+                         + antworten
+                 ) / 3
+
+        # Anzahl der Leckereien bestimmen
+        anzahl = round(punkte / 2)
+
+        st.divider()
+
+        st.subheader("Dein Samichlaus-Säckli")
+
+        if anzahl > 0:
+            st.markdown("### " + "🍊 " * anzahl)
+            st.markdown("### " + "🥜 " * anzahl)
+            st.markdown("### " + "🍫 " * anzahl)
+
+        if punkte >= 8:
+            st.success(
+                "🎅 Der Samichlaus ist beeindruckt! "
+                "Du warst dieses Jahr offenbar unerträglich vorbildlich. 😇"
+            )
+
+        elif punkte >= 5:
+            st.info(
+                "🎅 Gar nicht schlecht! "
+                "Über ein paar kleinere Verfehlungen sieht der Samichlaus großzügig hinweg."
+            )
+
+        elif punkte >= 3:
+            st.warning(
+                "🤨 Hmmm ... der Samichlaus blättert auffällig lange in seinem Buch. "
+                "Immerhin: Ein bisschen was ist noch im Säckli."
+            )
+
+        else:
+            st.error(
+                "😬 Oh. Der Samichlaus hat die Schokolade wieder aus dem Sack genommen. "
+                "Aus der Ferne hört man bereits Knecht Rupprecht ..."
+            )
+
 
     else:
 
