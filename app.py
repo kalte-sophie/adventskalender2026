@@ -462,6 +462,17 @@ if st.session_state.tag is not None:
     elif tag == 8:
         st.header("🎄 Vertrauen ist gut, Kontrolle ist besser!")
 
+        st.markdown("""
+        ### ⭐⭐⭐⭐⭐
+
+        **Was haben eine Fünf-Sterne-Bewertung und ein Kontrollkörper Typ 2 gemeinsam?**
+
+        Fünf Sterne sehen gut aus. Aber ob die Qualität stimmt,
+        muss trotzdem überprüft werden! 😂🤣
+        """)
+
+        st.divider()
+
         st.write("""
         Bei der **Farbeindringprüfung (PT)** werden Fehler sichtbar gemacht,
         die zur Oberfläche hin offen sind.
@@ -476,8 +487,8 @@ if st.session_state.tag is not None:
 
         Damit lässt sich regelmässig überprüfen:
 
-        - ⭐ **Anzeigefähigkeit:** Werden die künstlichen Risse zuverlässig angezeigt?
-        - 🧽 **Zwischenreinigung:** Wird überschüssiges Eindringmittel ausreichend entfernt?
+        - **Anzeigefähigkeit:** Werden die künstlichen Risse zuverlässig angezeigt?
+        - **Zwischenreinigung:** Wird überschüssiges Eindringmittel ausreichend entfernt?
 
         Durch den Vergleich mit einem dokumentierten Referenzzustand
         können Veränderungen des Prüfmittelsystems erkannt werden.
