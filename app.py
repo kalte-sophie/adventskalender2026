@@ -87,7 +87,7 @@ if st.session_state.tag is not None:
             str(bild),
             width=550
         )
-
+    # region 1
     elif tag == 1:
 
         st.markdown("Warum haben Chloridionen Hausverbot bei rostfreien Stählen?")
@@ -97,7 +97,9 @@ if st.session_state.tag is not None:
         st.markdown("Lochkorrosion, K01, ist der erste Eintrag im Katalog der Alterungsmechanismen (KATAM)")
         st.markdown("Der KATAM ist ein wichtiges Referenzdokument in der Alterungsüberwachung.")
 
+    # endregion 1
 
+    # region 2
     elif tag == 2:
 
         st.markdown("Es war einmal ein Eisen.")
@@ -115,9 +117,9 @@ if st.session_state.tag is not None:
         st.markdown("Doch ganz gleich, wie gut die Legierung war:")
         st.markdown("Auch Stahl wird älter.")
 
+    # endregion 2
 
-
-
+    # region 3
     elif tag == 3:
 
         st.markdown("### 🕯️ Advent, Advent, ein Lichtlein brennt ...")
@@ -233,7 +235,9 @@ if st.session_state.tag is not None:
             """
 
         )
+    # endregion 3
 
+    # region 4
     elif tag == 4:
         st.header("⚒️ Glück auf!")
         st.caption("""
@@ -298,6 +302,9 @@ if st.session_state.tag is not None:
             """
         )
 
+    # endregion 4
+
+    # region 5
     elif tag == 5:
         st.header("🍷🔥 Glühwein")
 
@@ -315,6 +322,9 @@ if st.session_state.tag is not None:
 
         st.video("https://www.youtube.com/watch?v=Zs5cgfYYeJ0&list=RDZs5cgfYYeJ0&start_radio=1")
 
+    # endregion 5
+
+    # region 6
 
     elif tag == 6:
         st.header("🎅 Der Samichlaus ist unterwegs")
@@ -393,7 +403,9 @@ if st.session_state.tag is not None:
                 "Aus der Ferne hört man bereits Knecht Rupprecht ..."
             )
 
+    # endregion 6
 
+    # region 7
     elif tag == 7:
         st.header("📜 Wenn Metallurgen dichten. Eine Ode an die Korrosion.")
 
@@ -440,10 +452,63 @@ if st.session_state.tag is not None:
         
         So here’s to rust: no doubt about it,
         
-        Most of us would stave without it.  
+        Most of us would starve without it.  
         """)
 
-        st.info("Danke an Mike für den Hinweis zu diesem Gedicht. 🙏")
+    # endregion 7
+
+    # region 8
+
+    elif tag == 8:
+        st.header("🎄 Vertrauen ist gut, Kontrolle ist besser!")
+
+        st.write("""
+        Bei der **Farbeindringprüfung (PT)** werden Fehler sichtbar gemacht,
+        die zur Oberfläche hin offen sind.
+
+        Doch woher wissen wir, ob unser Prüfverfahren zuverlässig funktioniert?
+
+        Hier kommt der **Kontrollkörper Typ 2 nach EN ISO 3452-3** ins Spiel!
+
+        Er besitzt fünf künstlich erzeugte, sternförmige Risse
+        unterschiedlicher Grösse sowie vier Bereiche mit
+        unterschiedlicher Oberflächenrauheit.
+
+        Damit lässt sich regelmässig überprüfen:
+
+        - ⭐ **Anzeigefähigkeit:** Werden die künstlichen Risse zuverlässig angezeigt?
+        - 🧽 **Zwischenreinigung:** Wird überschüssiges Eindringmittel ausreichend entfernt?
+
+        Durch den Vergleich mit einem dokumentierten Referenzzustand
+        können Veränderungen des Prüfmittelsystems erkannt werden.
+        """)
+
+        st.divider()
+
+        st.subheader("🎅 Neu im Sortiment: Die Weihnachtsedition!")
+
+        st.write("""
+        Warum immer nur sternförmige Risse?
+
+        Pünktlich zur Weihnachtszeit gibt es den Kontrollkörper Typ 2
+        jetzt auch mit fünf festlichen Tannenbäumchen! 🎄
+
+        **Erhältlich in Rot-Weiss und fluoreszierender X-mas-Edition!**
+
+        Jetzt bestellen, solange der Vorrat reicht! 🎁
+        """)
+
+        st.image(
+            "bild08.png",
+            use_container_width=True
+        )
+
+        st.caption(
+            "⚠️ Nur zur Festtagsprüfung, nicht normkonform! 😉"
+        )
+
+    # endregion 8
+
     else:
 
         st.info(
