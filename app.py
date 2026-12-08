@@ -520,6 +520,225 @@ if st.session_state.tag is not None:
 
     # endregion 8
 
+    # region 9
+    elif tag == 9:
+
+        st.header("🎄 Familientreffen bei den rostfreien Stählen")
+
+        st.write("""
+        Sie tragen alle denselben Familiennamen: **Rostfrei**.
+
+        Doch wer glaubt, dass deshalb alle gleich sind,
+        hat diese Familie noch nie an Weihnachten erlebt!
+
+        Sieben Familienmitglieder, sieben Persönlichkeiten.
+
+        **Vorhang auf für die rostfreie Weihnachtsfamilie!** 🎅
+        """)
+
+        st.divider()
+
+        st.subheader("👑 Oma 304 – Das Familienoberhaupt")
+        st.caption("1.4301 | X5CrNi18-10 | AISI 304")
+
+        st.write("""
+        Oma 304 ist die unangefochtene Chefin der Familie.
+
+        Seit Jahrzehnten hält sie die Familie zusammen.
+        Bewährt, vielseitig und überzeugt, dass früher
+        sowieso alles besser war.
+
+        Besonders stolz ist sie auf ihre **Passivschicht**.
+
+        Eine hauchdünne, chromreiche Oxidschicht,
+        die sie vor Korrosion schützt.
+
+        Oma nennt sie liebevoll ihre **Anti-Aging-Creme**. 💅✨
+
+        Und wehe, jemand kratzt daran!
+
+        Wobei Oma ganz gelassen bleibt:
+        Unter geeigneten Bedingungen bildet sich ihre
+        Passivschicht nämlich von selbst wieder neu.
+
+        **Ihr Lieblingssatz:**
+
+        *«Meine Lieben, das Geheimnis ewiger Jugend?
+        Genügend Chrom und eine gute Passivschicht!»* 👵✨
+
+        Allerdings weiss Oma auch:
+        Bei Chloriden und ungünstigen Umgebungsbedingungen
+        kann selbst ihre wunderbare Schutzschicht versagen.
+
+        Aber darüber spricht man beim Weihnachtsessen lieber nicht. 
+        """)
+
+        st.divider()
+
+        st.subheader("🍪 Tochter 304L – Die Figurbewusste")
+        st.caption("1.4306 | X2CrNi19-11 | AISI 304L")
+
+        st.write("""
+        Sie ist ganz die Mama, nur etwas moderner.
+
+        Sie achtet penibel auf ihren Kohlenstoffgehalt.
+
+        Low Carb ist für sie keine Modeerscheinung,
+        sondern Lebenseinstellung.
+
+        **Ihr Mantra:**
+
+        *«Kohlenstoff? Nein danke, ich achte auf meine Linie!»* 
+
+        Mit ihrem niedrigen Kohlenstoffgehalt reduziert sie
+        das Risiko der Chromkarbidbildung und damit
+        der Sensibilisierung.
+
+        **Kohlenstoffgehalt:** max. 0,03 Gew.-%
+        """)
+
+        st.divider()
+
+        st.subheader("🛡️ Tante 321 – Die Übervorsichtige")
+        st.caption("1.4541 | X6CrNiTi18-10 | AISI 321")
+
+        st.write("""
+        Sie verlässt das Haus grundsätzlich nicht ohne
+        ihren persönlichen Bodyguard: **Titan**.
+
+        Der kümmert sich um den Kohlenstoff,
+        bevor dieser mit Chrom irgendwelchen Unsinn anstellen kann.
+
+        **Ihr Lieblingssatz:**
+
+        *«Ohne meinen Titan gehe ich nirgendwohin!»* 
+
+        Titan bindet bevorzugt Kohlenstoff und vermindert
+        dadurch die Bildung von Chromkarbiden.
+
+        **Besonderheit:** Titanstabilisiert
+        """)
+
+        st.divider()
+
+        st.subheader("🧐 Onkel 347 – Der Besserwisser")
+        st.caption("1.4550 | X6CrNiNb18-10 | AISI 347")
+
+        st.write("""
+        Er ist überzeugt, dass seine Methode die beste ist.
+
+        Während Tante 321 auf Titan schwört,
+        setzt er demonstrativ auf **Niob**.
+
+        An jedem Weihnachtsessen führen die beiden
+        dieselbe Diskussion.
+
+        **Sein Überzeugung:**
+
+        *«Titan? Also ICH vertraue auf Niob!»* 😏
+
+        Auch Niob bindet Kohlenstoff und vermindert
+        dadurch die Bildung von Chromkarbiden.
+
+        **Besonderheit:** Niobstabilisiert
+        """)
+
+        st.divider()
+
+        st.subheader("🧂 Onkel 316 – Der Feinschmecker")
+        st.caption("1.4401 | X5CrNiMo17-12-2 | AISI 316")
+
+        st.write("""
+        Er hat einen etwas gehobenen Geschmack
+        und bringt grundsätzlich sein eigenes **Molybdän** mit.
+
+        Beim Weihnachtsessen wird er allerdings nervös,
+        sobald jemand zum Salzstreuer greift.
+
+        **Sein Lieblingssatz:**
+
+        *«Kann mir bitte jemand sagen,
+        wie hoch hier die Chloridkonzentration ist?!»* 😱
+
+        Molybdän verbessert insbesondere die Beständigkeit
+        gegen Loch- und Spaltkorrosion.
+
+        Aber auch Onkel 316 ist nicht gegen alles immun!
+        """)
+
+        st.divider()
+
+        st.subheader("🎁 Cousine 316L – Die Perfektionistin")
+        st.caption("1.4404 | X2CrNiMo17-12-2 | AISI 316L")
+
+        st.write("""
+        Sie hat alles im Griff.
+
+        **Low Carbon?** Selbstverständlich!
+
+        **Molybdän?** Natürlich!
+
+        Die Weihnachtsgeschenke sind bereits im Oktober
+        eingepackt, alphabetisch sortiert und mit einer
+        Excel-Liste dokumentiert.
+
+        **Ihr Motto:**
+
+        *«Gute Vorbereitung ist alles!»* 
+
+        Sie verbindet einen niedrigen Kohlenstoffgehalt
+        mit einer verbesserten Beständigkeit gegen
+        bestimmte lokale Korrosionsmechanismen.
+
+        **Kohlenstoffgehalt:** max. 0,03 Gew.-%
+        """)
+
+        st.divider()
+
+        st.subheader("🔍 Cousin 316Ti – Der Sicherheitsbeauftragte")
+        st.caption("1.4571 | X6CrNiMoTi17-12-2 | AISI 316Ti")
+
+        st.write("""
+        Er vertraut niemandem und schon gar nicht dem Zufall.
+
+        **Molybdän und Titan** gehören für ihn zur Grundausstattung.
+
+        Bevor die Familie die Kerzem am Weihnachtsbaum anzündet,
+        verlangt er eine Gefährdungsbeurteilung,
+        einen unterschriebenen Freigabeschein und eine Notfallübung mit allen Anwesenden.
+
+        **Sein grösste Angst:**
+
+        *«Moment! Ist das überhaupt qualifiziert?!»* 😂
+
+        **Besonderheiten:** Molybdänhaltig und titanstabilisiert
+        """)
+
+        st.divider()
+
+
+        st.success("""
+        🎄 **Die grosse Familienweisheit**
+
+        Rostfrei ist eben nicht gleich rostfrei!
+
+        Jedes Familienmitglied hat seine besonderen Stärken.
+        Aber auch rostfreie Stähle können korrodieren.
+
+        Entscheidend sind immer die Einsatzbedingungen
+        und die relevanten Korrosionsmechanismen.
+        """)
+
+        st.write("""
+        🎅 **Und die wichtigste Erkenntnis des Weihnachtsabends?**
+
+        *Man kann sich seine Familie nicht aussuchen.*
+
+        **Den passenden Werkstoff zum Glück schon!** 😂🎄
+        """)
+
+    # endregion 9
+
     else:
 
         st.info(
