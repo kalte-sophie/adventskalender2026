@@ -455,6 +455,8 @@ if st.session_state.tag is not None:
         Most of us would starve without it.  
         """)
 
+        st.info("Danke an Mike für den Hinweis zu diesem Gedicht. 🙏")
+
     # endregion 7
 
     # region 8
@@ -531,7 +533,7 @@ if st.session_state.tag is not None:
         Und wie das in manchen Familien so ist,
         von aussen sehen sie alle gleich aus!
 
-        Aber: Sieben Familienmitglieder, sieben Persönlichkeiten.
+        Sieben Familienmitglieder, sieben Persönlichkeiten.
 
         **Vorhang auf für die rostfreie Weihnachtsfamilie!** 🎅
         """)
@@ -738,6 +740,67 @@ if st.session_state.tag is not None:
         """)
 
     # endregion 9
+
+    # region 10
+
+    elif tag == 10:
+        st.header("Licht im Dunkeln 💡")
+
+        st.subheader("Wie entsteht Licht?")
+
+        st.write("""
+        Licht kann auf unterschiedliche Weise entstehen:
+
+        - **Temperaturstrahlung:** Ein stark erhitzter Körper beginnt
+          zu glühen, beispielsweise ein glühendes Stück Stahl.
+        - **Lumineszenz:** Licht entsteht ohne hohe Temperaturen.
+          Man spricht deshalb auch von *kaltem Leuchten*.
+          
+        Zur Lumineszenz gehört auch die **Fluoreszenz**.
+
+        Dabei nimmt ein Stoff Energie auf, beispielsweise durch UV-Licht,
+        und gibt sie nahezu unmittelbar als sichtbares Licht wieder ab.
+
+        Anders als beim Glühen muss der Stoff dafür nicht heiss werden.
+        """)
+
+
+        st.subheader("Warum ist Licht im Dunkeln so besonders?")
+
+        st.write("""
+        Weil der **Kontrast** entscheidend ist!
+
+        Genau das nutzen wir in der zerstörungsfreien Prüfung bei der
+        fluoreszierenden **Eindringprüfung (PT)** und
+        **Magnetpulverprüfung (MT)**.
+
+        Unter UV-A-Strahlung leuchten die fluoreszierenden Prüfmittel.
+        Vor einem dunklen Hintergrund werden selbst sehr feine
+        Fehleranzeigen gut sichtbar.
+        """)
+
+        st.divider()
+
+        st.subheader("🔴 Das Geheimnis von Rudolfs roter Nase")
+
+        st.write("""
+        Rudolfs Nase leuchtet bekanntlich rot.
+        Aber wie macht er das eigentlich?
+       
+        Drei wissenschaftliche These dazu:
+
+        - 🔥 **Temperaturstrahlung**
+          Dann müsste seine Nase mehrere Hundert Grad heiss sein. Autsch!
+
+        - ✨ **Fluoreszenz**
+          Dann bräuchte er eine geeignete Anregungsquelle.
+
+        - 🪲 **Biolumineszenz**
+          Vielleicht hat Rudolf ein paar Gene mit einem Glühwürmchen gemeinsam?
+        """)
+
+    #endregion 10
+
 
     else:
 
