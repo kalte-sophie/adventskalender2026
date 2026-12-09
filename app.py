@@ -528,10 +528,10 @@ if st.session_state.tag is not None:
         st.write("""
         Sie tragen alle denselben Familiennamen: **Rostfrei**.
 
-        Doch wer glaubt, dass deshalb alle gleich sind,
-        hat diese Familie noch nie an Weihnachten erlebt!
+        Und wie das in manchen Familien so ist,
+        von aussen sehen sie alle gleich aus!
 
-        Sieben Familienmitglieder, sieben Persönlichkeiten.
+        Aber: Sieben Familienmitglieder, sieben Persönlichkeiten.
 
         **Vorhang auf für die rostfreie Weihnachtsfamilie!** 🎅
         """)
