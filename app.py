@@ -741,6 +741,8 @@ if st.session_state.tag is not None:
 
     # endregion 9
 
+
+
     # region 10
 
     elif tag == 10:
@@ -800,6 +802,87 @@ if st.session_state.tag is not None:
         """)
 
     #endregion 10
+
+    # region 11
+
+    elif tag == 11:  # Datum der Weihnachtsfeier anpassen
+
+        st.header("💥 Kavitation: Wenn Bläschen zerstörerisch werden 🫧")
+
+        st.subheader("Wie entsteht Kavitation?")
+
+        st.write("""
+            Kavitation entsteht in Flüssigkeiten, wenn der lokale Druck
+            unter den Dampfdruck der Flüssigkeit fällt.
+
+            1. **Druckabfall:** Es bilden sich kleine Dampfblasen.
+            2. **Druckanstieg:** Die Dampfblasen kollabieren schlagartig.
+            3. **Werkstoffschädigung:** Druckstösse und Mikrostrahlen
+               können die Werkstoffoberfläche beschädigen.
+            """)
+
+        st.subheader("Wie sieht Kavitation aus?")
+
+        st.write("""
+                Wiederholte Blasenimplosionen können zu Materialabtrag
+                und kraterartigen Vertiefungen führen.
+                """)
+
+
+
+        st.subheader("Welche Komponenten sind besonders gefährdet?")
+
+        st.write("""
+            Besonders gefährdet sind Bereiche mit hohen
+            Strömungsgeschwindigkeiten und starken Druckänderungen.
+
+            - **Pumpen:** Laufräder, insbesondere im Eintrittsbereich
+            - **Armaturen:** Ventilsitze und Drosselstellen
+            """)
+
+        st.subheader("Welche Werkstoffe sind anfällig?")
+
+        st.write("""
+            Grundsätzlich können alle Werkstoffe durch Kavitation
+            geschädigt werden. Die Beständigkeit ist jedoch unterschiedlich.
+
+            - **Grauguss:** Häufig geringe Kavitationsbeständigkeit
+            - **Unlegierte und niedriglegierte Stähle:** Materialabtrag möglich
+            - **Rostfreie Stähle:** Je nach Gefüge und Festigkeit
+              teilweise höhere Beständigkeit
+            """)
+
+        st.info("""
+        Kavitation ist der Eintrag A03 im Katalog der Alterungsmechanismen (KATAM) und wird der Gruppe Verschleiss und Abrieb zugeordnet. 
+        """
+        )
+
+        st.divider()
+
+        st.subheader("🥂 Heute ist Weihnachtsfeier!")
+
+        st.write("""
+            Es darf also angestossen ewrden! 🍾🎄
+
+            Beim Sekt entstehen ebenfalls unzählige kleine Bläschen.
+
+            **Aber Vorsicht: Nicht verwechseln!**
+
+            Die Bläschen im Sekt bestehen überwiegend aus CO₂
+            und sind keine Kavitationsblasen.
+
+            Und sollte morgen früh der Kopf etwas brummen ...
+            """)
+
+        st.success("""
+            **Dann handelt es sich vermutlich um einen Kater
+            und nicht um Kavitation!**
+
+            Zwei völlig unterschiedliche Schädigungsmechanismen,
+            die aber beide Spuren hinterlassen können! 😂 
+            """)
+
+    # endregion 11
 
 
     else:
