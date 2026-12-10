@@ -741,8 +741,6 @@ if st.session_state.tag is not None:
 
     # endregion 9
 
-
-
     # region 10
 
     elif tag == 10:
@@ -789,7 +787,7 @@ if st.session_state.tag is not None:
         Rudolfs Nase leuchtet bekanntlich rot.
         Aber wie macht er das eigentlich?
        
-        Drei wissenschaftliche These dazu:
+        Drei wissenschaftliche Thesen dazu:
 
         - 🔥 **Temperaturstrahlung**
           Dann müsste seine Nase mehrere Hundert Grad heiss sein. Autsch!
