@@ -88,7 +88,7 @@ if st.session_state.tag is not None:
             width=550
         )
     # region 1
-    elif tag == 1:
+    elif tag == 10:
 
         st.markdown("Warum haben Chloridionen Hausverbot bei rostfreien Stählen?")
 
@@ -881,6 +881,38 @@ if st.session_state.tag is not None:
             """)
 
     # endregion 11
+
+    # region 12
+    elif tag == 12:
+        st.header("🎁 Geschenke")
+
+        st.write("""
+           Weil Wochenende ist, gibt es heute keine Wissenschaft, keine Werkstoffe und keine Weiterbildung.
+
+           Vielleicht nutzt ihr das Wochenende um noch Weihnachtsgeschenke zu besorgen? 
+           
+           Dann ist dieses Lied genau das richtige.🎶
+           
+
+
+           **Geschenke, Geschenke, Geschenke** 🎁🎁🎁:
+           """)
+
+        st.video("https://www.youtube.com/watch?v=dJUG97zUTg8&list=RDdJUG97zUTg8&start_radio=1")
+
+    # endregion 12
+
+    # region 13
+    elif tag == 13:
+        st.header("🕯️🕯️🕯️ Dritter Advent")
+
+        st.write("""
+           Heute gibt es einen Podcast für euch:
+           """)
+
+        st.video("https://www.youtube.com/watch?v=dIFW-VokgqU&list=PLL0SWcFqypClH6_BM-b1BggB7_qifpWgs&index=28")
+
+    # endregion 13
 
 
     else:
