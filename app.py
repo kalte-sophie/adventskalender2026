@@ -910,7 +910,7 @@ if st.session_state.tag is not None:
            Heute gibt es einen Podcast für euch:
            """)
 
-        st.video("https://www.youtube.com/watch?v=dIFW-VokgqU&list=PLL0SWcFqypClH6_BM-b1BggB7_qifpWgs&index=28")
+        st.video("https://www.youtube.com/watch?v=dIFW-VokgqU")
 
     # endregion 13
 
