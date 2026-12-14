@@ -914,6 +914,44 @@ if st.session_state.tag is not None:
 
     # endregion 13
 
+    elif tag == 14:
+        st.header("Vorsicht, Fressgefahr!")
+
+        st.subheader("Adhäsiver Verschleiss (KATAM A05)")
+
+        st.write("""
+        Wenn zwei metallische Oberflächen unter Druck
+        aufeinander gleiten, können an mikroskopisch kleinen
+        Kontaktstellen lokale Verschweissungen entstehen.
+
+        Bei weiterer Bewegung werden diese Verbindungen
+        wieder aufgerissen. Dabei kann Material übertragen
+        oder herausgerissen werden.
+
+        **Das nennt man adhäsiven Verschleiss.**
+        
+        **Besonders kritisch:**
+        Hohe Flächenpressung, ungünstige Werkstoffpaarungen
+        und unzureichende Schmierung.
+        """)
+
+        st.info("""
+        Weitet sich dieser Mechanismus unter grosser
+        Flächenpressung auf **makroskopische Bereiche** aus,
+        spricht man auch von **Fressen** oder Reibverschweissung.
+        """)
+
+        st.divider()
+
+        st.subheader("🎄 Achtung, kritische Jahreszeit!")
+
+        st.write("""
+        Ein bisschen Naschen in der Adventszeit?
+        Völlig in Ordnung! 🍪
+
+        **Aber Vorsicht, wenn sich das Ganze
+        auf makroskopische Bereiche ausdehnt!** 😱
+        """)
 
     else:
 
