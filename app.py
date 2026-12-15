@@ -953,6 +953,42 @@ if st.session_state.tag is not None:
         auf makroskopische Bereiche ausdehnt!** 😱
         """)
 
+    elif tag == 15:
+        st.header("🔊 Schall Poesie")
+
+        st.markdown("""
+        Heute gibt es zwei kleine kleine Limericks über die Herausforderungen
+        der Ultraschallprüfung und die Bedeutung der Qualifizierung.
+
+        ---
+
+
+        Ein Riss in der Naht, winzig klein,  
+        der wollte partout unsichtbar sein.  
+        Er streute den Schall,  
+        versteckte sich überall,  
+        doch eins der Echos fing ihn doch noch ein!
+
+        ---
+
+        Eine Prüfperson versprach Stein und Bein:  
+        „Mein Ultraschall findet jeden Riss, gross und klein!“  
+        Doch beim Qualifizieren  
+        muss man dann demonstrieren:  
+        So einfach kann Prüfen nicht sein!
+        """)
+
+        st.info("""
+
+        Eine zerstörungsfreie Prüfung ist nur dann aussagekräftig,
+        wenn wir wissen, **was das Prüfverfahren unter den gegebenen
+        Bedingungen zuverlässig nachweisen kann.**
+
+        Genau deshalb werden ZfP-Prüfsysteme qualifiziert.
+
+        **Denn: Nicht gefunden heisst nicht automatisch nicht vorhanden!**
+        """)
+
     else:
 
         st.info(
