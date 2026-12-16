@@ -88,7 +88,7 @@ if st.session_state.tag is not None:
             width=550
         )
     # region 1
-    elif tag == 10:
+    elif tag == 1:
 
         st.markdown("Warum haben Chloridionen Hausverbot bei rostfreien Stählen?")
 
@@ -914,6 +914,7 @@ if st.session_state.tag is not None:
 
     # endregion 13
 
+    # region 14
     elif tag == 14:
         st.header("Vorsicht, Fressgefahr!")
 
@@ -953,6 +954,9 @@ if st.session_state.tag is not None:
         auf makroskopische Bereiche ausdehnt!** 😱
         """)
 
+    # endregion 14
+
+    # region 15
     elif tag == 15:
         st.header("🔊 Schall Poesie")
 
@@ -974,7 +978,6 @@ if st.session_state.tag is not None:
         Eine Prüfperson versprach Stein und Bein:  
         „Mein Ultraschall findet jeden Riss, gross und klein!“  
         Doch beim Qualifizieren  
-        muss man dann demonstrieren:  
         So einfach kann Prüfen nicht sein!
         """)
 
@@ -989,6 +992,207 @@ if st.session_state.tag is not None:
         **Denn: Nicht gefunden heisst nicht automatisch nicht vorhanden!**
         """)
 
+    # endregion 15
+
+    # region 16
+    elif tag == 16:
+        st.header("🎄 Kristallographie am Weihnachtsbaum")
+
+        st.image("bild16.png", use_container_width=True)
+
+        st.write(
+            "Auch Atome mögen Ordnung. Aber nicht alle bevorzugen "
+            "dieselbe Anordnung. Und das hat Folgen für die "
+            "Eigenschaften unserer Werkstoffe!"
+        )
+
+        st.markdown("### Kubisch raumzentriert (krz)")
+
+        st.write(
+            "Ferritische Stähle besitzen ein krz-Gitter: "
+            "Atome an den acht Würfelecken und eines im Zentrum."
+        )
+
+        st.markdown("### Kubisch flächenzentriert (kfz)")
+
+        st.write(
+            "Austenitische Stähle besitzen ein kfz-Gitter: "
+            "Atome an den acht Würfelecken und jeweils eines "
+            "in der Mitte der sechs Würfelflächen."
+        )
+
+        st.markdown("### Schon gewusst?")
+
+        st.write(
+            "Die Kristallstruktur beeinflusst, wie leicht sich "
+            "Versetzungen bewegen können und damit, wie gut "
+            "sich ein Werkstoff plastisch verformen lässt."
+            "Kfz und krz besitzen beide zahlreiche Gleitsysteme. "
+            "Entscheidend ist aber nicht nur deren Anzahl, "
+            "sondern wie leicht sie aktiviert werden können.\n\n"
+        )
+
+        st.info("Viel Spass beim Schmücken.")
+    # endregion 16
+
+    # region 18
+    elif tag == 18:
+        st.header("Vorsicht Ferien!")
+
+        st.write(
+            "Endlich Weihnachtsferien!"
+        )
+
+        st.markdown("**Doch kaum ist der Leistungsbetrieb beendet, geht es los:**")
+
+        st.markdown("""
+        🤧 Die Erkältung meldet sich.
+
+        🤕 Der Rücken zwickt.
+
+        🥱 Die Müdigkeit schlägt zu.
+        """)
+
+        st.write(
+            "Offenbar hat der menschliche Körper seine ganz eigene "
+            "Stillstandsproblematik!"
+        )
+
+        st.markdown("### Und im Kraftwerk?")
+
+        st.write(
+            "Auch dort können während eines Stillstands plötzlich "
+            "Probleme auftreten, die im Leistungsbetrieb keine "
+            "Rolle gespielt haben."
+        )
+
+        st.markdown("**Stillstandskorrosion (KATAM ZK02)**")
+
+        st.markdown("""
+        Während eines Anlagenstillstands können sich die Bedingungen verändern:
+
+        - **Temperatur:** Das Medium wird kälter.
+        - **Sauerstoff:** Beim Öffnen von Systemen kann Luftsauerstoff eindringen.
+        - **Stagnation:** Medien stehen still und örtlich können ungünstige Bedingungen entstehen.
+
+        Die Folge können lokale Korrosionsangriffe sein,
+        insbesondere Loch- und Muldenkorrosion, Mikrobiologische Korrosion oder Spaltkorrosion.
+        """)
+
+        st.info(
+            "**Stillstand bedeutet nicht Stillstand der Korrosion!**\n\n"
+            "Deshalb brauchen Komponenten auch während eines Anlagenstillstands "
+            "geeignete Schutzmassnahmen, beispielsweise Nass-, Trocken- "
+            "oder chemische Konservierung."
+        )
+
+        st.markdown("### Was hilft gegen die Stillstandswehwehchen?")
+
+        st.write(
+            "**Beim Menschen:** Ein lockerer Spaziergang, Erholung und ein "
+            "funktionierendes Immunsystem."
+        )
+
+        st.write(
+            "**Bei der Anlage:** Geeignete Konservierung, kontrollierte "
+            "Umgebungsbedingungen und, wo sinnvoll und vorgesehen, "
+            "regelmässige Funktionstests."
+        )
+
+        st.success(
+            "In diesem Sinne: Ganz schöne Ferien. \n\n"
+            "Aber Vorsicht: Wer rastet, der rostet!"
+        )
+
+    #endregion 18
+
+    # region 20
+    elif tag == 20:
+        st.header("Lost in the Light 🕯️🕯️🕯️🕯️")
+
+        st.write("Vier Kerzen brennen. Weihnachten ist ganz nah.")
+
+        st.markdown("**Musik an und in Stimmung kommen.**")
+
+        st.markdown("🎶 Für euch heute **Bahamas** mit **Lost in the Light**")
+
+        st.video("https://www.youtube.com/watch?v=jPJNt1eTVNY&list=RDjPJNt1eTVNY&start_radio=1")
+
+        st.success("Einen wunderschönen 4. Advent! ✨")
+
+    # endregion 20
+
+    # region 21
+    elif tag == 21:
+        st.header("🥱 Der perfekte Moment ... wird heut verpennt")
+
+        st.write(
+            "Es ist wieder soweit. "
+            "Der kürzeste Tag des Jahres. "
+            "Kaum Tageslicht "                                               
+            "und es fällt schwer die Augen aufzuhalten."
+        )
+
+        st.markdown("**Sogar die Werkstoffe sind müde!**")
+
+        st.write(
+            "Im KATAM finden sich gleich fünf Ermüdungsphänomene. "
+            "Und jedes hat seine ganz eigenen Sorgen. "
+            "Aber was hilft gegen die Müdigkeit?"
+        )
+
+        st.markdown("""
+        - **E01 – Kolben- und Rotationsmaschinen:** Ständiges Drehen und Schwingen macht müde.
+
+          **Abhilfe:** Unwuchten beseitigen, Schwingungen reduzieren.
+
+        - **E02 – Betriebstransienten:** Immer dieses An- und Abfahren!
+
+          **Abhilfe:** Temperatur- und Druckänderungen möglichst schonend gestalten und Lastwechsel begrenzen.
+
+        - **E03 – Temperaturschichtung:** Oben warm, unten kalt. Das hält doch keiner aus!
+
+          **Abhilfe:** Wechselnde thermische Spannungen reduzieren.
+
+        - **E04 – Strömungsvibrationen:** Wenn das Wasser einfach keine Ruhe gibt.
+
+          **Abhilfe:** Strömungsanregungen und Resonanzen vermeiden.
+
+        - **E05 – Hertzsche Flächenpressung:** Ständig unter Druck. Und das immer wieder!
+
+          **Abhilfe:** Kontaktspannungen reduzieren, geeignete Schmierung sicherstellen.
+        """)
+
+        st.info(
+            "💡 **Wusstet ihr schon:**\n\n"
+            "Werkstoffe ermüden nicht einfach durch lange Betriebszeiten, "
+            "sondern durch **wiederholte Beanspruchungen**.\n\n"
+            "Selbst Spannungen unterhalb der Streckgrenze können "
+            "bei ausreichend vielen Lastwechseln zu Ermüdungsrissen führen."
+        )
+
+        st.write(
+            "**Bei Menschen hilft Ausschlafen oder auch eine Tasse Kaffee. "
+            "Bei Werkstoffen leider nicht!**"
+        )
+
+        st.write(
+            "Denn ein einmal entstandener Ermüdungsriss "
+            "verschwindet auch durch eine Ruhepause nicht."
+        )
+
+        st.success(
+            "**Mein Tipp:**\n\n"
+            "Geht doch einfach mal früh ins Bett, um 16:38 Uhr geht heute eh schon die Sonne unter. 😴"
+        )
+
+        st.markdown("🎶 Max Raabe brings auf den Punkt:")
+
+        st.video("https://www.youtube.com/watch?v=m_Pvo5veOss&list=RDm_Pvo5veOss&start_radio=1")
+
+    # endregion 21
+
+
     else:
 
         st.info(
@@ -999,3 +1203,5 @@ if st.session_state.tag is not None:
 
         st.session_state.tag = None
         st.rerun()
+
+
