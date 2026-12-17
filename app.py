@@ -1035,6 +1035,92 @@ if st.session_state.tag is not None:
         st.info("Viel Spass beim Schmücken.")
     # endregion 16
 
+    # region 17
+    elif tag == 17:
+        st.header("🚨 MeteoKATAM: Erhebliche Korrosionsgefahr!")
+
+        st.caption("""
+        Korrosionsbulletin vom 17. Dezember 2026
+        | Fachstelle für metallurgische Wettergefahren
+        """)
+
+        st.error("""
+        🔴 **GEFAHRENSTUFE 4 von 5 – GROSS**
+
+        Gebietsweise erhebliche Taupunktkorrosionsgefahr!
+        
+        **Besonders in den Regionen Döttingen, Däniken und Leibstadt erhöhte Gefahr!**
+        """)
+
+        st.subheader("⚠️ Aktuelle Gefahrenlage")
+
+        st.write("""
+        Warme, feuchte Luftmassen treffen auf kalte Bauteiloberflächen.
+        Verbreitet ist mit Taupunktunterschreitungen und lokaler
+        Kondenswasserbildung zu rechnen.
+
+        
+        """)
+
+        st.subheader("⚠️ Besonders gefährdete Gebiete")
+
+        st.markdown("""
+        - **Unlegierte und niedriglegierte Stähle:**
+          Erhöhte Rostgefahr auf ungeschützten Oberflächen.
+        - **Austenitische CrNi-Stähle:**
+          Bei Chloridablagerungen erhöhte Gefahr lokaler Korrosion.
+        - **Kältebrücken und schlecht belüftete Bereiche:**
+          Erhöhte Wahrscheinlichkeit von Kondenswasserbildung.
+        """)
+
+        st.subheader("Erwartete Schadensereignisse")
+
+        st.write("""
+        Es muss mit flächiger Korrosion und örtlichen
+        Korrosionsangriffen gerechnet werden.
+
+        Bei ungünstiger Kombination von Werkstoff, korrosivem
+        Medium und Zugspannungen sind auch
+        **Spannungsrisskorrosionsereignisse** möglich.
+        """)
+
+        st.subheader("🛡️ Verhaltensempfehlungen")
+
+        st.markdown("""
+        - Ungeschützte Stahloberflächen schützen.
+        - Taupunktunterschreitungen durch geeignete Klimatisierung vermeiden.
+        - Chloridablagerungen entfernen.
+        - Gefährdete Bauteile regelmässig kontrollieren.
+        """)
+
+        st.divider()
+
+        st.subheader("🔭 Prognose für die Weihnachtsfeiertage")
+
+        st.warning("""
+        **Keine wesentliche Entspannung der Korrosionslage in Sicht!**
+
+        Während Schneemänner zunehmend an Substanz verlieren,
+        droht dasselbe auch ungeschützten Stahloberflächen. ☃️
+        """)
+
+        st.divider()
+
+        st.info("""
+        💡 **Hintergrundwissen: Taupunktkorrosion (KATAM ZK01)**
+
+        Taupunktkorrosion entsteht, wenn Wasserdampf an ausreichend
+        kalten Metalloberflächen kondensiert.
+
+        Der entstehende Feuchtigkeitsfilm ermöglicht bei Anwesenheit
+        von Sauerstoff oder korrosiven Verunreinigungen
+        elektrochemische Reaktionen, sprich Korrosion.
+
+        **Auch bei schönstem Wetter kann auf
+        Metalloberflächen Korrosionsgefahr herrschen!**
+        """)
+    # endregion 17
+
     # region 18
     elif tag == 18:
         st.header("Vorsicht Ferien!")
