@@ -1192,6 +1192,22 @@ if st.session_state.tag is not None:
 
     #endregion 18
 
+    # region 19
+    elif tag == 19:
+        st.header("Mehr Podcasts")
+
+        st.write("""
+           Heute gibt es nochmal einen Podcast für euch:
+           
+           Der Montan Talk aus Leoben. 
+           
+           Besonders Episode 3 zu Nickel-Basis Legierungen könnte euch gefallen. 
+           """)
+
+        st.markdown("[🎧 Hier geht's zum Podcast](https://www.montantalk.at/montan-werkstoff-talk/)")
+
+    # endregion 19
+
     # region 20
     elif tag == 20:
         st.header("Lost in the Light 🕯️🕯️🕯️🕯️")
