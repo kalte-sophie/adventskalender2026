@@ -977,7 +977,8 @@ if st.session_state.tag is not None:
 
         Eine Prüfperson versprach Stein und Bein:  
         „Mein Ultraschall findet jeden Riss, gross und klein!“  
-        Doch beim Qualifizieren  
+        Doch beim Qualifizieren:  
+        muss man dann demonstrieren.
         So einfach kann Prüfen nicht sein!
         """)
 
